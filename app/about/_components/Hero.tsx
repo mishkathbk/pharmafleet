@@ -22,11 +22,11 @@ export default function Hero() {
           <div className="relative">
                <TextStaggerAnimation
             text="  Strengthening Pharmacies With Seamless Delivery Support"
-            className="text-3xl sm:text-5xl lg:text-6xl font-serif font-bold text-[#22774e] leading-tight "
+            className="text-3xl sm:text-5xl lg:text-6xl font-serif font-bold text-[#1a5539] leading-tight "
            
           /> 
           
-            <p className= "mt-6 text-gray-600 text-lg sm:text-xl leading-relaxed">
+            <p className= "mt-6 text-gray-700 text-lg sm:text-xl leading-relaxed">
              We optimize last-mile delivery for pharmacies by providing secure handling, rapid pickups, and transparent tracking. Your patients receive their medications on time, and your team stays efficient and stress-free.
             </p>
 
@@ -34,7 +34,7 @@ export default function Hero() {
               <div className=" h-10 md:h-14 w-14 bg-green-600 text-white rounded-full flex items-center justify-center text-2xl font-bold shadow-lg">
                 ✓
               </div>
-              <p className="text-gray-700 text-md md:text-lg">
+              <p className="text-gray-800 text-md md:text-lg">
                 Trusted by thousands for safe & fast delivery
               </p>
             </div>

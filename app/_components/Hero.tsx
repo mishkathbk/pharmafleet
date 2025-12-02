@@ -17,10 +17,10 @@ export default function Hero() {
         <div className="relative">
           <TextStaggerAnimation
             text=" Empowering Pharmacies With Secure, On-Time Deliveries"
-            className="text-3xl sm:text-5xl lg:text-6xl  font-serif font-bold text-[#22774e] leading-tight "
+            className="text-3xl sm:text-5xl lg:text-6xl  font-serif font-bold text-[#1a5539] leading-tight "
           />
 
-          <p className="mt-6 text-gray-600 text-lg sm:text-xl leading-relaxed mb-8">
+          <p className="mt-6 text-gray-700 text-lg sm:text-xl leading-relaxed mb-8">
            We empower pharmacies with reliable, efficient, and fully transparent medicine delivery services. From pickup to doorstep delivery, our platform streamlines your logistics so you can serve your patients better and grow your business.
           </p>
 
