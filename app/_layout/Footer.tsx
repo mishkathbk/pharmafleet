@@ -54,16 +54,10 @@ const Footer = () => {
       </div>
 
       {/* Bottom Section */}
-      <div className="pb-8 px-6 md:px-12 lg:px-20">
+      <div className="pb-8 px-8 md:px-12 lg:px-20">
         <h2 className="text-center text-white text-sm md:text-base lg:text-lg font-poppins leading-tight">
-          © 2025 Pharma Fleet | Crafted by{" "}
-          <Link
-            className="font-semibold underline-offset-2 hover:underline"
-            target="_blank"
-            href=""
-          >
-            Pharma Fleet
-          </Link>
+          © 2025 Pharma Fleet | Crafted by <span className="font-bold italic">Malbriz infotech</span> {""}
+          
         </h2>
       </div>
     </footer>

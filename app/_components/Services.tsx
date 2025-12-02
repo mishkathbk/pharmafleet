@@ -36,7 +36,7 @@ export default function ServiceSection() {
           className="object-cover"
           priority
         />
-        <div className="absolute inset-0 bg-black/30"></div>
+        <div className="absolute inset-0 bg-black/5"></div>
       </div>
       <div className="relative z-10 max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 md:gap-20 items-center">
         {/* RIGHT SIDE IMAGE WITH PREMIUM DESIGN */}

@@ -5,10 +5,10 @@ import CardAnimation from "../components/animations/CardAnimation";
 
 export default function Hero() {
   return (
-    <section className="relative overflow-hidden py-14 md:py-28 px-[1.25rem] sm:px-10 md:px-16 lg:px-24">
+    <section className="relative bg-white overflow-hidden py-14 md:py-28 px-[1.25rem] sm:px-10 md:px-16 lg:px-24">
       {/* Background blob */}
-      <div className="absolute inset-0 -z-10">
-        <div className="absolute top-0 left-1/3 w-96 h-96 bg-green-300/40 rounded-full blur-3xl" />
+      <div className="absolute inset-0 ">
+        <div className="absolute top-0 left-1/3 w-96 h-96 bg-green-300/40 rounded-full blur-2xl" />
         <div className="absolute bottom-0 left-0 w-80 h-80 bg-green-600/30 rounded-full blur-3xl" />
       </div>
 
@@ -17,7 +17,7 @@ export default function Hero() {
         <div className="relative">
           <TextStaggerAnimation
             text=" Empowering Pharmacies With Secure, On-Time Deliveries"
-            className="text-3xl sm:text-5xl lg:text-6xl  font-serif font-bold text-[#0d4d2e] leading-tight "
+            className="text-3xl sm:text-5xl lg:text-6xl  font-serif font-bold text-[#22774e] leading-tight "
           />
 
           <p className="mt-6 text-gray-600 text-lg sm:text-xl leading-relaxed mb-8">
@@ -36,7 +36,7 @@ export default function Hero() {
             <CardAnimation index={1} delay={0.4}>
               <a
                 href="/about"
-                className="border  border-[#00A36C] px-4 md:px-6 py-2.5 md:py-3 rounded-lg hover:bg-white hover:text-[#14213d] transition"
+                className="border  border-[#00A36C] text-black px-4 md:px-6 py-2.5 md:py-3 rounded-lg hover:bg-white hover:text-[#14213d] transition"
               >
                 Learn More
               </a>
@@ -46,7 +46,7 @@ export default function Hero() {
 
         {/* Right Image with Overlay */}
         <div className="relative">
-          <div className="absolute -top-5 -right-5 w-40 h-40 bg-green-400/20 blur-2xl rounded-full"></div>
+          <div className="absolute -top-5 -right-5 w-40 h-40 bg-green-400/50 blur-2xl rounded-full"></div>
 
           <div className="rounded-3xl overflow-hidden shadow-2xl border border-white/50 backdrop-blur-xl">
             <Image

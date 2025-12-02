@@ -18,8 +18,8 @@ export default function Header() {
 
   return (
     <header className="bg-[#097969] text-white font-serif sticky top-0 z-[500]">
-      <div className=" px-6 md:px-8 py-2 md:py-3 flex items-center justify-between">
-        <Link href="/">
+      <div className=" px-6 md:px-8 py-4 md:py-7 flex items-center justify-between relative">
+        <Link href="/" className="absolute -left-4 md:left-1 top-2 md:top-4">
           {" "}
           <Image
             src={Logo}
@@ -27,6 +27,9 @@ export default function Header() {
             className="h-12 w-36 md:w-52  md:h-16 object-cover"
           />
         </Link>
+        <div>
+
+        </div>
 
         {/* Desktop Navigation */}
         <nav className="hidden md:flex gap-8 text-lg">

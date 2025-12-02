@@ -1,5 +1,4 @@
 "use client";
-import Image from "next/image";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
@@ -7,7 +6,6 @@ import { z } from "zod";
 // import Facebook from "@public/instagram.svg";
 // import Instagram from "@public/instagram.svg";
 
-import Link from "next/link";
 
 const Hero = () => {
   const mySchema = z.object({
@@ -48,7 +46,7 @@ const Hero = () => {
     );
 
     const mailtoLink = `mailto:thepharmafleet@gmail.com?subject=${subject}&body=${body}`;
-    window.location.href = mailtoLink;
+    window.open(mailtoLink);
 
     setTimeout(() => reset(), 500);
     alert("Message sent!");
@@ -81,7 +79,7 @@ const Hero = () => {
                 {...register("name")}
                 type="text"
                 placeholder="Your Name"
-                className="w-full px-4 py-3 border border-gray-300 rounded-md"
+                className="w-full px-4 py-3 border border-gray-300 rounded-md text-black"
               />
               {errors.name && (
                 <p className="text-red-600">*{errors.name.message}</p>
@@ -93,7 +91,7 @@ const Hero = () => {
                 {...register("email")}
                 type="email"
                 placeholder="Email Address"
-                className="w-full px-4 py-3 border border-gray-300 rounded-md"
+                className="w-full px-4 py-3 border border-gray-300 rounded-md text-black"
               />
               {errors.email && (
                 <p className="text-red-600">*{errors.email.message}</p>
@@ -105,7 +103,7 @@ const Hero = () => {
                 {...register("number")}
                 type="tel"
                 placeholder="Phone Number"
-                className="w-full px-4 py-3 border border-gray-300 rounded-md"
+                className="w-full px-4 py-3 border border-gray-300 rounded-md text-black"
               />
               {errors.number && (
                 <p className="text-red-600">*{errors.number.message}</p>
@@ -117,7 +115,7 @@ const Hero = () => {
                 {...register("address")}
                 type="text"
                 placeholder="Address"
-                className="w-full px-4 py-3 border border-gray-300 rounded-md"
+                className="w-full px-4 py-3 border border-gray-300 rounded-md text-black"
               />
               {errors.address && (
                 <p className="text-red-600">*{errors.address.message}</p>
@@ -130,7 +128,7 @@ const Hero = () => {
               {...register("message")}
               placeholder="Write a Message"
               rows={5}
-              className="w-full px-4 py-3 border border-gray-300 rounded-md"
+              className="w-full px-4 py-3 border border-gray-300 rounded-md text-black"
             ></textarea>
             {errors.message && (
               <p className="text-red-600">*{errors.message.message}</p>
@@ -179,22 +177,22 @@ const Hero = () => {
         </div> */}
       </div>
       {/* MAP SECTION */}
-<div className="w-full mt-8">
-  <h3 className="text-center text-2xl md:text-3xl font-serif font-semibold text-[#0d4d2e] mb-6">
-    Our Location
-  </h3>
+      <div className="w-full mt-8">
+        <h3 className="text-center text-2xl md:text-3xl font-serif font-semibold text-[#0d4d2e] mb-6">
+          Our Location
+        </h3>
 
-  <div className="w-full h-64 md:h-96  overflow-hidden shadow-lg px-0 md:px-28">
-    <iframe
-      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3151.835434509374!2d144.9537363159049!3d-37.8162797420217!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6ad65d43f1f1c7ab%3A0x5045675218ce6e0!2sMelbourne%20VIC!5e0!3m2!1sen!2s!4v1700000000000!5m2!1sen!2s"
-      width="100%"
-      height="100%"
-      allowFullScreen={false}
-      loading="lazy"
-      referrerPolicy="no-referrer-when-downgrade"
-    ></iframe>
-  </div>
-</div>
+        <div className="w-full h-64 md:h-96  overflow-hidden shadow-lg px-0 md:px-28">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2839.514340772046!2d-63.6217813!3d44.627403699999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4b5a21004c6c3c99%3A0x5f2656f38a7e59d3!2sPharma%20fleet%20safe%20%26%20secure%20deliveries!5e0!3m2!1sen!2sin!4v1764702321673!5m2!1sen!2sin"
+            width="100%"
+            height="100%"
+            allowFullScreen={false}
+            loading="lazy"
+            referrerPolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+      </div>
 
     </section>
   );

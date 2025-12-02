@@ -8,12 +8,11 @@ export default function Hero() {
   return (
     <main className="">
 
-      {/** ------------------- HERO ------------------- **/}
-      <section className="relative overflow-hidden py-14 md:py-28 px-[1.25rem] sm:px-10 md:px-16 lg:px-24">
+      <section className="relative bg-white overflow-hidden py-14 md:py-28 px-[1.25rem] sm:px-10 md:px-16 lg:px-24">
         
         {/* Background blob */}
-        <div className="absolute inset-0 -z-10">
-          <div className="absolute top-0 left-1/3 w-96 h-96 bg-green-300/40 rounded-full blur-3xl" />
+        <div className="absolute inset-0 ">
+          <div className="absolute top-0 left-1/3 w-96 h-96 bg-green-300/40 rounded-full blur-2xl" />
           <div className="absolute bottom-0 left-0 w-80 h-80 bg-green-600/30 rounded-full blur-3xl" />
         </div>
 
@@ -23,7 +22,7 @@ export default function Hero() {
           <div className="relative">
                <TextStaggerAnimation
             text="  Strengthening Pharmacies With Seamless Delivery Support"
-            className="text-3xl sm:text-5xl lg:text-6xl font-serif font-bold text-[#0d4d2e] leading-tight "
+            className="text-3xl sm:text-5xl lg:text-6xl font-serif font-bold text-[#22774e] leading-tight "
            
           /> 
           
@@ -43,7 +42,7 @@ export default function Hero() {
 
           {/* Right Image with Overlay */}
           <div className="relative">
-            <div className="absolute -top-5 -right-5 w-40 h-40 bg-green-400/20 blur-2xl rounded-full"></div>
+            <div className="absolute -top-5 -right-5 w-40 h-40 bg-green-400 blur-2xl rounded-full"></div>
 
             <div className="rounded-3xl overflow-hidden shadow-2xl border border-white/50 backdrop-blur-xl">
               <Image src={aboutImg} alt="About" className="object-cover" priority />
